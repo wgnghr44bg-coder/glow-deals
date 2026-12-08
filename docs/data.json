@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07T17:00+00:00",
+ "bijgewerkt": "2026-12-08T07:00+00:00",
  "koersen": {
   "GBP": 1.1951715071112705,
   "USD": 0.9203865623561895,
@@ -13,7 +13,7 @@
    "levering": "Levert in Nederland.",
    "home": "https://www.notino.nl/charlotte-tilbury/",
    "bijgewerkt": "2026-12-07T17:00+00:00",
-   "fout": null,
+   "fout": "HTTP 403 voor https://www.notino.nl/charlotte-tilbury/",
    "items": [
     {
      "naam": "Charlotte Tilbury Pillow Talk Lip And Cheek Glow",
@@ -215,7 +215,7 @@
    "eu": true,
    "levering": "Levert in Nederland (vanuit Duitsland).",
    "home": "https://www.breuninger.com/nl/merken/charlotte-tilbury/",
-   "bijgewerkt": "2026-12-07T17:00+00:00",
+   "bijgewerkt": "2026-12-08T07:00+00:00",
    "fout": null,
    "items": [
     {
@@ -275,19 +275,19 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury, EXAGGER-EYES VOLUME MASCARA KIT",
-     "prijs": 34.0,
-     "munt": "EUR",
-     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/exagger-eyes-volume-mascara-kit/1003435905/p/",
-     "img": "https://cms.brnstc.de/product_images/870x1192p/cpne/media/images/product/26/9/1003435905_5056446661713_1_1790324678000.webp",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury, CHARLOTTE'S HOLLYWOOD MINI BRUSH SET",
      "prijs": 59.0,
      "munt": "EUR",
      "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/charlottes-hollywood-mini-brush-set/1003440633/p/",
      "img": "https://cms.brnstc.de/product_images/870x1192p/cpne/media/images/product/26/9/1003440633_5056446661249_1_1790324677000.webp",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury, EXAGGER-EYES VOLUME MASCARA KIT",
+     "prijs": 34.0,
+     "munt": "EUR",
+     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/exagger-eyes-volume-mascara-kit/1003435905/p/",
+     "img": "https://cms.brnstc.de/product_images/870x1192p/cpne/media/images/product/26/9/1003435905_5056446661713_1_1790324678000.webp",
      "voorraad": true
     },
     {
@@ -299,22 +299,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury, MORE SEX",
-     "prijs": 23.0,
-     "munt": "EUR",
-     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/more-sex/1001641123/p/",
-     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/24/4/5056446634427_1_1714125966053.webp",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury, THE SUPER NUDES",
-     "prijs": 38.0,
-     "munt": "EUR",
-     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/the-super-nudes/1001257405/p/",
-     "img": "https://cms.brnstc.de/product_images/870x1192p/cpne/media/images/product/26/4/1001257405_5056446642866_1_1775174400000.webp",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury, INSTANT MAGICAL FACIAL DRY SHEET",
      "prijs": 24.0,
      "munt": "EUR",
@@ -323,19 +307,27 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury, CHARLOTTE'S MAGIC BODY CREAM",
-     "prijs": 25.0,
+     "naam": "Charlotte Tilbury, MORE SEX",
+     "prijs": 23.0,
      "munt": "EUR",
-     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/charlottes-magic-body-cream/1001524839/p/",
-     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/23/7/5056446615204_1_1689851237514.webp",
+     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/more-sex/1001641123/p/",
+     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/24/4/5056446634427_1_1714125966053.webp",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury, MAGIC EYE RESCUE REFILLABLE",
-     "prijs": 59.0,
+     "naam": "Charlotte Tilbury, CHARLOTTE'S MAGIC CREAM REFILL",
+     "prijs": 87.0,
      "munt": "EUR",
-     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/magic-eye-rescue-refillable/1001257130/p/",
-     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/21/8/5060696178167_1_1629908939726.webp",
+     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/charlottes-magic-cream-refill/1003153343/p/",
+     "img": "https://cms.brnstc.de/product_images/870x1192p/cpne/media/images/product/26/3/1003153343_5056446656887_1_1773273600000.webp",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury, PENCIL SHARPENER",
+     "prijs": 10.0,
+     "munt": "EUR",
+     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/pencil-sharpener/1000899767/p/",
+     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/s3li/1122x1536/19/03/5060332320929_0.webp",
      "voorraad": true
     },
     {
@@ -344,6 +336,14 @@
      "munt": "EUR",
      "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/charlottes-magic-lip-oil-crystal-elixir/1001095949/p/",
      "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/20/9/5060542727396_1_1599750909495.webp",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury, MAGIC EYE RESCUE REFILLABLE",
+     "prijs": 59.0,
+     "munt": "EUR",
+     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/magic-eye-rescue-refillable/1001257130/p/",
+     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/21/8/5060696178167_1_1629908939726.webp",
      "voorraad": true
     },
     {
@@ -363,19 +363,19 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury, THE CLASSIC",
+     "prijs": 26.0,
+     "munt": "EUR",
+     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/the-classic/1000899807/p/",
+     "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/s3li/1122x1536/20/06/5060542728355_1.webp",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury, LOVE FREQUENCY",
      "prijs": 90.0,
      "munt": "EUR",
      "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/love-frequency/1001641130/p/",
      "img": "https://cms.brnstc.de/product_images/870x1192p/cpro/media/images/product/24/4/5056446634250_1_1713524828691.webp",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury, PILLOW TALK PUSH UP LASHES",
-     "prijs": 18.0,
-     "munt": "EUR",
-     "url": "https://www.breuninger.com/nl/b/charlotte-tilbury/pillow-talk-push-up-lashes/1001425106/p/",
-     "img": "https://cms.brnstc.de/product_images/870x1192p/cpne/media/images/product/26/4/1001425106_5060542728188_1_1775174400000.webp",
      "voorraad": true
     }
    ]
@@ -386,7 +386,7 @@
    "eu": true,
    "levering": "Levert in Nederland via de Nederlandse webshop, prijzen in euro.",
    "home": "https://www.spacenk.com/nl/merken/c/charlotte-tilbury",
-   "bijgewerkt": "2026-12-07T17:00+00:00",
+   "bijgewerkt": "2026-12-08T07:00+00:00",
    "fout": null,
    "items": [
     {
@@ -480,30 +480,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Finish Refill",
-     "prijs": 40.25,
+     "naam": "Charlotte Tilbury Pillow Talk Push Up Lashes Mascara",
+     "prijs": 18.4,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/poeder/airbrush-flawless-finish-refill-MUK200036440.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw29ac860b/products/CHARLOTTE/UK200036440_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Magic Cream Refill",
-     "prijs": 85.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/vochtinbrengende-cremes/dag-moisturiser/magic-cream-refill-MUK200061933.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw6f88f249/products/CHARLOTTE/UK200061933_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Mini Pillow Talk Lip Kit",
-     "prijs": 24.15,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/lippen/lippenstift-2/mini-pillow-talk-lip-kit-MUK200063160.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw19d9ef01/products/CHARLOTTE/UK200063160_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/ogen/mascara/pillow-talk-push-up-lashes-mascara-MUK200027736.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwabdb728c/products/CHARLOTTE/UK200027736_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -543,39 +525,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Wonderglow Face Primer",
-     "prijs": 19.55,
+     "naam": "Charlotte Tilbury Airbrush Flawless Finish Refill",
+     "prijs": 40.25,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/grondverf/wonderglow-face-primer-MUK200024740.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf910f5d8/products/CHARLOTTE/UK200024740_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Airbrush Flawless Setting Spray Matte",
-     "prijs": 24.15,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/spray/airbrush-flawless-setting-spray-matte-MUK200057803.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwa7bd555f/products/CHARLOTTE/UK200057803_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Unreal Skin Sheer Glow Tint",
-     "prijs": 42.55,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/merken/c/charlotte-tilbury/charlotte-tilbury-make-up/charlotte-tilbury-foundation/unreal-skin-sheer-glow-tint-UK200050571.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd54d4729/products/CHARLOTTE/UK200050571_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Magic Vanish Colour Corrector",
-     "prijs": 35.65,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/concealer/magic-vanish-colour-corrector-MUK200057001.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw5011dd03/products/CHARLOTTE/UK200057001_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/teint/poeder/airbrush-flawless-finish-refill-MUK200036440.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw29ac860b/products/CHARLOTTE/UK200036440_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -588,93 +543,66 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Pillow Talk Push Up Lashes - Dream Pop",
-     "prijs": 32.2,
+     "naam": "Charlotte Tilbury Magic Cream Refill",
+     "prijs": 85.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/ogen/mascara/pillow-talk-push-up-lashes---dream-pop-MUK200061617.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd3188351/products/CHARLOTTE/UK200061617_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/huidverzorging/vochtinbrengende-cremes/dag-moisturiser/magic-cream-refill-MUK200061933.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw6f88f249/products/CHARLOTTE/UK200061933_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Powder & Sculpt Brush",
-     "prijs": 41.4,
+     "naam": "Charlotte Tilbury Wonderglow Face Primer",
+     "prijs": 19.55,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/poederkwasten/powder-sculpt-brush-MUK200024745.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd1e028f7/products/CHARLOTTE/UK200024745_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/teint/grondverf/wonderglow-face-primer-MUK200024740.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf910f5d8/products/CHARLOTTE/UK200024740_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Hollywood Complexion Brush",
-     "prijs": 41.4,
+     "naam": "Charlotte Tilbury Pillow Talk Matte Beauty Blush Wand",
+     "prijs": 34.5,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/foundation-kwasten/hollywood-complexion-brush-MUK200024743.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw5c0e5c76/products/CHARLOTTE/UK200024743_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/wangen/blush/pillow-talk-matte-beauty-blush-wand-MUK200061616.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw3f014a73/products/CHARLOTTE/UK200061616_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Luxury Eye Palette",
-     "prijs": 30.0,
+     "naam": "Charlotte Tilbury Airbrush Flawless Setting Spray Matte",
+     "prijs": 24.15,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/ogen/oogschaduw/luxury-eye-palette-MUK200057029.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw027b087f/products/CHARLOTTE/UK200057029_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/teint/spray/airbrush-flawless-setting-spray-matte-MUK200057803.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwa7bd555f/products/CHARLOTTE/UK200057803_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beautiful Skin Bronzer Brush",
-     "prijs": 41.4,
+     "naam": "Charlotte Tilbury Unreal Highlighter",
+     "prijs": 42.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/blush-bronzer-kwasten/beautiful-skin-bronzer-brush-MUK200034736.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwe34015e8/products/CHARLOTTE/UK200034736_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/merken/c/charlotte-tilbury/unreal-highlighter-MUK200064975.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw5a76800f/products/CHARLOTTE/UK200064975_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Glow Toner",
-     "prijs": 18.4,
+     "naam": "Charlotte Tilbury Lip Cheat Contour Duo",
+     "prijs": 25.3,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/toner/toners/glow-toner-MUK200034838.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw2868c50a/products/CHARLOTTE/UK200034838_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/lippen/lipliner/lip-cheat-contour-duo-MUK200055595.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw3391a141/products/CHARLOTTE/UK200055595_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Magic Night Cream Refill",
-     "prijs": 40.25,
+     "naam": "Charlotte Tilbury Hyaluronic Happikiss",
+     "prijs": 21.74,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/vochtinbrengende-cremes/nachtcreme/magic-night-cream-refill-MUK200057005.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf636a551/products/CHARLOTTE/UK200057005_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Matte Revolution Lipstick",
-     "prijs": 33.93,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/lippen/lippenstift-2/matte-revolution-lipstick-MUK200041393.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw10c94b11/products/CHARLOTTE/UK200041393_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Take it Off",
-     "prijs": 29.9,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/reinigers/reinigingsmiddel/take-it-off-MUK200054070.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw3205a1d4/products/CHARLOTTE/UK200054070_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Beautiful Skin Radiant Concealer",
-     "prijs": 32.2,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/concealer/beautiful-skin-radiant-concealer-MUK200035821.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw1bf9f23f/products/CHARLOTTE/UK200035821_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/lippen/lippen-vlek/hyaluronic-happikiss-MUK200029150.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw5089a22e/products/CHARLOTTE/UK200029150_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -687,21 +615,48 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Charlotte’s Magic Hydrator Mist",
-     "prijs": 40.25,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/toner/nevels-sprays/charlottes-magic-hydrator-mist-MUK200049226.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwed3e3476/products/CHARLOTTE/UK200049226_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Eyes to Mesmerise Walk of No Shame",
+     "naam": "Charlotte Tilbury Hollywood Exagger-eyes Liner Duo",
      "prijs": 29.9,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/ogen/oogschaduw/eyes-to-mesmerise-walk-of-no-shame-MUK200031121.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw76aa17cf/products/CHARLOTTE/UK200031121_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/ogen/eyeliner/hollywood-exagger-eyes-liner-duo-MUK200028729.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw2070faa2/products/CHARLOTTE/UK200028729_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Glow Toner",
+     "prijs": 18.4,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/huidverzorging/toner/toners/glow-toner-MUK200034838.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw2868c50a/products/CHARLOTTE/UK200034838_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Hot Lips",
+     "prijs": 33.93,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/lippen/lippenstift-2/hot-lips-MUK200024669.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwfca8aeb8/products/CHARLOTTE/UK200024669_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte’s Magic Hydration Revival Cleanser",
+     "prijs": 14.95,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/huidverzorging/reinigers/reinigingsmiddel/charlottes-magic-hydration-revival-cleanser-MUK200049227.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwabb26894/products/CHARLOTTE/UK200049227_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Bronzer & Blusher Brush",
+     "prijs": 41.4,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/blush-bronzer-kwasten/bronzer-blusher-brush-MUK200024744.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwc0bc1c3b/products/CHARLOTTE/UK200024744_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -714,66 +669,48 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Eye Blender Brush",
-     "prijs": 29.9,
+     "naam": "Charlotte Tilbury Charlotte’s Magic Hydrator Mist",
+     "prijs": 40.25,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/multifunctionele-borstels/eye-blender-brush-MUK200024746.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw96462c68/products/CHARLOTTE/UK200024746_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/huidverzorging/toner/nevels-sprays/charlottes-magic-hydrator-mist-MUK200049226.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwed3e3476/products/CHARLOTTE/UK200049226_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Law Of Attraction - Magic Energy",
+     "naam": "Charlotte Tilbury Luxury Eye Palette",
+     "prijs": 30.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/ogen/oogschaduw/luxury-eye-palette-MUK200057029.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw027b087f/products/CHARLOTTE/UK200057029_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Magic Night Cream Refill",
+     "prijs": 40.25,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/huidverzorging/vochtinbrengende-cremes/nachtcreme/magic-night-cream-refill-MUK200057005.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf636a551/products/CHARLOTTE/UK200057005_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Law Of Attraction - Calm Bliss",
      "prijs": 23.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/geur/persoonlijke-geur/geur/law-of-attraction---magic-energy-MUK200050166.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw2b6206f7/products/CHARLOTTE/UK200050166_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/geur/persoonlijke-geur/geur/law-of-attraction---calm-bliss-MUK200050160.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwfc34afac/products/CHARLOTTE/UK200050160_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Lip Blur",
-     "prijs": 33.35,
+     "naam": "Charlotte Tilbury Immediate Skin Revival On The Go Set",
+     "prijs": 80.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/lippen/lipgloss/airbrush-flawless-lip-blur-MUK200038800.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwdd17f88e/products/CHARLOTTE/UK200038800_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Dark Spot Correcting Radiance Recovery Serum",
-     "prijs": 34.5,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/behandeling/serums/dark-spot-correcting-radiance-recovery-serum-MUK200055175.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw93e2341c/products/CHARLOTTE/UK200055175_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Magic Complexion Brush",
-     "prijs": 51.75,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/poederkwasten/magic-complexion-brush-MUK200024750.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw861802bf/products/CHARLOTTE/UK200024750_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Super Nudes Liner Duo",
-     "prijs": 29.9,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/ogen/eyeliner/super-nudes-liner-duo-MUK200031923.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwb0c69338/products/CHARLOTTE/UK200031923_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Bigger Brighter Eyes Eyeshadow Palette",
-     "prijs": 54.05,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/ogen/oogschaduw/bigger-brighter-eyes-eyeshadow-palette-MUK200024758.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw845f7b0e/products/CHARLOTTE/UK200024758_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/geschenken/geschenksets/immediate-skin-revival-on-the-go-set-MUK200058385.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwdd4cb0a6/products/CHARLOTTE/UK200058385_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -786,12 +723,75 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beautiful Skin Foundation",
-     "prijs": 46.0,
+     "naam": "Charlotte Tilbury Star Confidence",
+     "prijs": 23.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/stichting/beautiful-skin-foundation-MUK200033334.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw0ad3fe9a/products/CHARLOTTE/UK200033334_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/geur/persoonlijke-geur/geur/star-confidence-MUK200058372.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw3ccca3b2/products/CHARLOTTE/UK200058372_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Magic Serum Crystal Elixir",
+     "prijs": 31.05,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/huidverzorging/vochtinbrengende-cremes/magic-serum-crystal-elixir-MUK200053593.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwae5ea077/products/CHARLOTTE/UK200053593_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Magic Complexion Brush",
+     "prijs": 51.75,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/accessoires/make-up-kwasten/poederkwasten/magic-complexion-brush-MUK200024750.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw861802bf/products/CHARLOTTE/UK200024750_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Bronzing Powder Refill",
+     "prijs": 39.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/teint/poeder/bronzing-powder-refill-MUK200027133.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw3d193439/products/CHARLOTTE/UK200027133_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlottes Magic Body Cream",
+     "prijs": 23.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/bad-lichaam/vochtinbrengende-creme-oli%C3%ABn-voor-het-lichaam/body-lotion/charlottes-magic-body-cream-MUK200038746.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw2ada0b3b/products/CHARLOTTE/UK200038746_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Super Nudes Liner Duo",
+     "prijs": 29.9,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/ogen/eyeliner/super-nudes-liner-duo-MUK200031923.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwb0c69338/products/CHARLOTTE/UK200031923_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Goddess Skin Clay Mask",
+     "prijs": 48.3,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/huidverzorging/behandeling/maskers/goddess-skin-clay-mask-MUK200061630.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw7db709bb/products/CHARLOTTE/UK200061630_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Hot Lips 2.0",
+     "prijs": 25.88,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/lippen/lippenstift-2/hot-lips-2.0-MUK200024781.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw013c8dfa/products/CHARLOTTE/UK200024781_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -840,30 +840,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beauty Light Wand in Pillow Talk",
-     "prijs": 35.65,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/wangen/blush/beauty-light-wand-in-pillow-talk-MUK200027124.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw1e7dc204/products/CHARLOTTE/UK200027124_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Airbrush Flawless Setting Spray",
      "prijs": 36.8,
      "munt": "EUR",
      "was": null,
      "url": "https://www.spacenk.com/nl/make-up/teint/spray/airbrush-flawless-setting-spray-MUK200027677.html",
      "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw6bc2a52e/products/CHARLOTTE/UK200027677_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Beauty Treasure Chest Set",
-     "prijs": 215.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/teint-sets-paletten/charlottes-beauty-treasure-chest-set-MUK200058477.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf2e2ab5e/products/CHARLOTTE/UK200058477_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -885,6 +867,24 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Charlotte's Beauty Treasure Chest Set",
+     "prijs": 215.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/teint-sets-paletten/charlottes-beauty-treasure-chest-set-MUK200058477.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf2e2ab5e/products/CHARLOTTE/UK200058477_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Beauty Light Wand in Pillow Talk",
+     "prijs": 35.65,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/wangen/blush/beauty-light-wand-in-pillow-talk-MUK200027124.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw1e7dc204/products/CHARLOTTE/UK200027124_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Hollywood Mini Brush Set",
      "prijs": 59.0,
      "munt": "EUR",
@@ -894,75 +894,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Invisible UV Flawless Poreless Primer SPF50",
-     "prijs": 48.3,
+     "naam": "Charlotte Tilbury Pillow Talk Dreams Come True Set",
+     "prijs": 390.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/teint/grondverf/invisible-uv-flawless-poreless-primer-spf50-MUK200040848.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw90f913bb/products/CHARLOTTE/UK200040848_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/lippensets-paletten/pillow-talk-dreams-come-true-set-MUK200058486.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw637363d0/products/CHARLOTTE/UK200058486_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Cheek To Chic Blush",
-     "prijs": 40.25,
+     "naam": "Charlotte Tilbury Pillow Talk Mini Glossy Lips Duo Medium",
+     "prijs": 26.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/wangen/blush/cheek-to-chic-blush-MUK200024579.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwf1ae0c75/products/CHARLOTTE/UK200024579_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Lip Lustre",
-     "prijs": 14.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/lippen/lipgloss/lip-lustre-MUK200024659.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw12f9b354/products/CHARLOTTE/UK200024659_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Iconic Magic Skin Duo Spf",
-     "prijs": 105.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/geschenken/geschenksets/charlottes-iconic-magic-skin-duo-spf-MUK200058485.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwdb37e74b/products/CHARLOTTE/UK200058485_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Hydration Revival Skincare Discovery Set",
-     "prijs": 50.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/winkelen-op-huidtype/gemengde-huid/charlottes-hydration-revival-skincare-discovery-set-MUK200058476.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw20a0f5d9/products/CHARLOTTE/UK200058476_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Glowgasm Face Palette - Nudegasm",
-     "prijs": 52.51,
-     "munt": "EUR",
-     "was": 75.0,
-     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/teint-sets-paletten/glowgasm-face-palette---nudegasm-MUK200055610.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwe38d0b8b/products/CHARLOTTE/UK200055610_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Big Lip Plumgasm Strawberry Chocolate",
-     "prijs": 37.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/lippensets-paletten/big-lip-plumgasm-strawberry-chocolate-MUK200058381.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw9c0d82cd/products/CHARLOTTE/UK200058381_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Super Nudes Spotlight Lip and Cheek Kit",
-     "prijs": 35.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/wangen-sets-paletten/super-nudes-spotlight-lip-and-cheek-kit-MUK200058483.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw79bd92c5/products/CHARLOTTE/UK200058483_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/lippensets-paletten/pillow-talk-mini-glossy-lips-duo-medium-MUK200058382.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw1213c9f2/products/CHARLOTTE/UK200058382_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -975,6 +921,51 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Lip Lustre",
+     "prijs": 14.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/lippen/lipgloss/lip-lustre-MUK200024659.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw12f9b354/products/CHARLOTTE/UK200024659_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Glowgasm Face Palette - Nudegasm",
+     "prijs": 52.51,
+     "munt": "EUR",
+     "was": 75.0,
+     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/teint-sets-paletten/glowgasm-face-palette---nudegasm-MUK200055610.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwe38d0b8b/products/CHARLOTTE/UK200055610_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte's Iconic Magic Skin Duo Spf",
+     "prijs": 105.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/geschenken/geschenksets/charlottes-iconic-magic-skin-duo-spf-MUK200058485.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwdb37e74b/products/CHARLOTTE/UK200058485_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Airbrush Brightening Flawless Finish",
+     "prijs": 46.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/teint/poeder/airbrush-brightening-flawless-finish-MUK200060675.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw821ecfbf/products/CHARLOTTE/UK200060675_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Matte Revolution Lipstick - Limited Edition",
+     "prijs": 33.35,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.spacenk.com/nl/make-up/lippen/lippenstift-2/matte-revolution-lipstick---limited-edition-MUK200031924.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dwd6c3f057/products/CHARLOTTE/UK200031924_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury More Sex Exagger-Eyes Set",
      "prijs": 43.0,
      "munt": "EUR",
@@ -984,30 +975,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Brow Lift",
-     "prijs": 22.43,
+     "naam": "Charlotte Tilbury Super Radiance Resurfacing Facial",
+     "prijs": 59.8,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/ogen/wenkbrauwen/brow-lift-MUK200029890.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw770d904d/products/CHARLOTTE/UK200029890_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "url": "https://www.spacenk.com/nl/huidverzorging/reinigers/scrubs-exfolianten/super-radiance-resurfacing-facial-MUK200029734.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw227a7441/products/CHARLOTTE/UK200029734_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Protect and Prime Set",
-     "prijs": 57.0,
+     "naam": "Charlotte Tilbury The Sophisticate Look",
+     "prijs": 150.94,
      "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/teint-sets-paletten/airbrush-flawless-protect-and-prime-set-MUK200058480.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw31da15f5/products/CHARLOTTE/UK200058480_CHARLOTTE.jpg?sw=292&amp;sh=292",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Magic Eye Rescue Cream Refill",
-     "prijs": 51.75,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.spacenk.com/nl/huidverzorging/oogzorg/oogbehandeling/magic-eye-rescue-cream-refill-MUK200032458.html",
-     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dweb902064/products/CHARLOTTE/UK200032458_CHARLOTTE.jpg?sw=292&amp;sh=292",
+     "was": 201.25,
+     "url": "https://www.spacenk.com/nl/make-up/make-up-sets-paletten/teint-sets-paletten/the-sophisticate-look-MUK200040833.html",
+     "img": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw5ae084da/products/CHARLOTTE/UK200040833_CHARLOTTE.jpg?sw=292&amp;sh=292",
      "voorraad": true
     },
     {
@@ -1036,7 +1018,7 @@
    "eu": false,
    "levering": "Levert in Nederland vanuit het VK; controleer bij afrekenen of er btw of invoerkosten bijkomen.",
    "home": "https://www.cultbeauty.com/c/brands/charlotte-tilbury/",
-   "bijgewerkt": "2026-12-07T17:00+00:00",
+   "bijgewerkt": "2026-12-08T07:00+00:00",
    "fout": null,
    "items": [
     {
@@ -1220,21 +1202,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Pillow Talk Matte Beauty Blush Wand 12ml (Various Shades)",
-     "prijs": 35.65,
+     "naam": "Charlotte Tilbury Glow Toner (Various Sizes)",
+     "prijs": 18.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-pillow-talk-matte-beauty-blush-wand-12ml-various-shades/14221084/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/14221084-1015257501373067.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Walk of No Shame Eyeliner",
-     "prijs": 28.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-walk-of-no-shame-eyeliner/13313723/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313723-1924896610412976.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-glow-toner-various-sizes/13798781/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13798781-1684967726104047.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1247,30 +1220,21 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Walk of No Shame Eyeliner",
+     "prijs": 28.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-walk-of-no-shame-eyeliner/13313723/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313723-1924896610412976.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury The Classic Classic Brown",
      "prijs": 26.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.cultbeauty.com/p/charlotte-tilbury-the-classic-classic-brown/13322963/",
      "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13322963-9404896480636702.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Magic Eye Rescue Refill",
-     "prijs": 52.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-eye-rescue-refill/13313745/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313745-8175350014243927.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Feline Flick",
-     "prijs": 32.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-feline-flick/13323393/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13323393-5144896640411560.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1283,21 +1247,21 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Feline Flick",
+     "prijs": 32.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-feline-flick/13323393/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13323393-5144896640411560.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Airbrush Flawless Finish Travel Size Powder 3.4g (Various Shades)",
      "prijs": 26.45,
      "munt": "EUR",
      "was": null,
      "url": "https://www.cultbeauty.com/p/charlotte-tilbury-airbrush-flawless-finish-travel-size-powder-3.4g-various-shades/15367214/",
      "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/15367214-1095350546044468.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Matte Revolution",
-     "prijs": 36.8,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-matte-revolution/13323147/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13323147-1755354672891598.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1310,21 +1274,30 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Matte Revolution",
+     "prijs": 36.8,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-matte-revolution/13323147/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13323147-1755354672891598.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte's Magic Eye Rescue Refill",
+     "prijs": 52.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-eye-rescue-refill/13313745/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313745-8175350014243927.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Magic Water Cream Refill 50ml",
      "prijs": 87.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-water-cream-refill-50ml/14681058/",
      "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/14681058-7935350024782108.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Luxury Palette - The Rock Chick",
-     "prijs": 56.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-luxury-palette-the-rock-chick/13313621/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313621-5074896615994362.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1337,24 +1310,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Charlotte's Magic Life Changing Lip Mask - Magic Sheer Glow 42g",
-     "prijs": 32.2,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-life-changing-lip-mask-magic-sheer-glow-42g/17165064/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/17165064-6675269118895855.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Beautiful Skin Sun-Kissed Glow Bronzer 21g (Various Shades)",
-     "prijs": 54.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-beautiful-skin-sun-kissed-glow-bronzer-21g-various-shades/13798776/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13798776-1035350551865998.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Collection of Emotions More Sex 10ml",
      "prijs": 23.0,
      "munt": "EUR",
@@ -1364,21 +1319,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Instant Magic Facial Dry Sheet Mask",
-     "prijs": 24.0,
+     "naam": "Charlotte Tilbury Charlotte's Magic Life Changing Lip Mask - Magic Sheer Glow 42g",
+     "prijs": 32.2,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-instant-magic-facial-dry-sheet-mask/13323244/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13323244-8284896480284529.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Magic Night Cream Refill",
-     "prijs": 110.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-night-cream-refill/13313744/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313744-1855350014136200.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-life-changing-lip-mask-magic-sheer-glow-42g/17165064/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/17165064-6675269118895855.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1391,6 +1337,24 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Beautiful Skin Sun-Kissed Glow Bronzer 21g (Various Shades)",
+     "prijs": 54.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-beautiful-skin-sun-kissed-glow-bronzer-21g-various-shades/13798776/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13798776-1035350551865998.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Luxury Palette - The Rock Chick",
+     "prijs": 56.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-luxury-palette-the-rock-chick/13313621/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313621-5074896615994362.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Magic Night Cream (Various Sizes)",
      "prijs": 40.25,
      "munt": "EUR",
@@ -1400,21 +1364,30 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beautiful Skin Island Glow Easy Tanning Drops- Medium/Deep 30ml",
-     "prijs": 43.7,
+     "naam": "Charlotte Tilbury Charlotte's Magic Night Cream Refill",
+     "prijs": 110.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-beautiful-skin-island-glow-easy-tanning-drops-medium-deep-30ml/16168170/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/16168170-4375222204967261.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-night-cream-refill/13313744/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313744-1855350014136200.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Eye Blender Brush",
-     "prijs": 32.0,
+     "naam": "Charlotte Tilbury Charlotte's Fragrance Collection Of Emotions",
+     "prijs": 51.75,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-eye-blender-brush/13350143/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13350143-5414898323046652.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-fragrance-collection-of-emotions/17927838/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/17927838-9615369183956389.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Beautiful Skin Island Lip and Cheek Blusher 2.5g (Various Shades)",
+     "prijs": 34.5,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-beautiful-skin-island-lip-and-cheek-blusher-2.5g-various-shades/15367222/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/15367222-1395257499049207.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1436,21 +1409,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Luxury Palette - Walk of No Shame",
-     "prijs": 56.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-luxury-palette-walk-of-no-shame/13313722/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313722-1194896610353438.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Eye Liner Brush",
      "prijs": 25.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.cultbeauty.com/p/charlotte-tilbury-eye-liner-brush/13313641/",
      "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313641-8794896605740008.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Eye Blender Brush",
+     "prijs": 32.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-eye-blender-brush/13350143/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13350143-5414898323046652.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1463,15 +1436,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beautiful Skin Bronzing Brush",
-     "prijs": 45.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-beautiful-skin-bronzing-brush/13798820/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13798820-1034960477641945.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Goddess Skin Clay Mask",
      "prijs": 49.0,
      "munt": "EUR",
@@ -1481,12 +1445,30 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Collection of Emotions Magic Energy 100ml",
-     "prijs": 149.5,
+     "naam": "Charlotte Tilbury Luxury Palette - Walk of No Shame",
+     "prijs": 56.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-collection-of-emotions-magic-energy-100ml/15335085/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/15335085-3115350016337864.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-luxury-palette-walk-of-no-shame/13313722/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313722-1194896610353438.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Beautiful Skin Bronzing Brush",
+     "prijs": 45.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-beautiful-skin-bronzing-brush/13798820/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13798820-1034960477641945.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Luxury Palette - The Queen of Glow",
+     "prijs": 56.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-luxury-palette-the-queen-of-glow/13313702/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313702-9724896608895684.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1499,21 +1481,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Pillow Talk Fair Mini Glossy Lips Duo",
-     "prijs": 24.15,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-pillow-talk-fair-mini-glossy-lips-duo/17165060/",
-     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/17165060-5555274315350682.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Luxury Palette - Pillow Talk",
      "prijs": 56.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.cultbeauty.com/p/charlotte-tilbury-luxury-palette-pillow-talk/13313677/",
      "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13313677-1694896607551432.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Pillow Talk Fair Mini Glossy Lips Duo",
+     "prijs": 24.15,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-pillow-talk-fair-mini-glossy-lips-duo/17165060/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/17165060-5555274315350682.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
     },
     {
@@ -1551,6 +1533,15 @@
      "url": "https://www.cultbeauty.com/p/charlotte-tilbury-pillow-talk-dreams-luxury-palette/13720373/",
      "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/13720373-1534945709418276.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
      "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte's Magic Cream 150ml",
+     "prijs": 224.25,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.cultbeauty.com/p/charlotte-tilbury-charlotte-s-magic-cream-2026-150ml/17638973/",
+     "img": "https://www.cultbeauty.com/images?url=https://static.thcdn.com/productimg/original/17638973-1795350014489396.jpg&format=webp&auto=avif&width=640&height=640&fit=crop",
+     "voorraad": true
     }
    ]
   },
@@ -1560,7 +1551,7 @@
    "eu": false,
    "levering": "Niet elk product wordt naar Nederland verstuurd: Amazon laat dit zien bij het product. Invoerkosten worden bij het afrekenen bijgeteld.",
    "home": "https://www.amazon.com/s?k=charlotte+tilbury&rh=p_89%3ACharlotte+Tilbury",
-   "bijgewerkt": "2026-12-07T17:00+00:00",
+   "bijgewerkt": "2026-12-08T07:00+00:00",
    "fout": null,
    "items": [
     {
@@ -1589,7 +1580,7 @@
    "eu": true,
    "levering": "Levert in Nederland.",
    "home": "https://www.charlottetilbury.com/nl",
-   "bijgewerkt": "2026-12-07T17:00+00:00",
+   "bijgewerkt": "2026-12-08T07:00+00:00",
    "fout": null,
    "items": [
     {
@@ -1737,6 +1728,15 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Exagger-eyes Volume Mascara 10ml",
+     "prijs": 34.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-volume-mascara",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/3J9BCViWBnbZLLxMfU7x09/58baec9e3b3d959d3dd2048cfe611541/043_240003_EXAGGEREYES_MASCARA_P_FULL_SIZE_OPEN_WITH_BRUSH_KK_2405.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Luxury Palette",
      "prijs": 56.0,
      "munt": "EUR",
@@ -1752,6 +1752,15 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-bronzer-medium",
      "img": "https://images.ctfassets.net/wlke2cbybljx/1iRxmRIbVXc3MANLqTO9El/da36f3295e5ba990449072371d2206aa/Beautiful-Skin-Bronzer-Medium-Packshot.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Unreal Skin & Blush Healthy Glow Duo",
+     "prijs": 81.0,
+     "munt": "EUR",
+     "was": 90.0,
+     "url": "https://www.charlottetilbury.com/nl/product/unreal-skin-foundation-blush-stick-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/14R4QEUy05FQBpdBCAWy4M/81be89e2cc813b117560699a7dfab360/Unreal_Blush_Foundation.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -1782,6 +1791,15 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Airbrush Flawless Foundation",
+     "prijs": 54.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-foundation-shade-5-neutral",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/5XjyYC3eHF5VjSz5jFWOo9/8b4006d6eb78976f3cd24a1d98b69349/AFF_FOUNDATION_OPEN_5N.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Magic Vanish",
      "prijs": 38.0,
      "munt": "EUR",
@@ -1809,15 +1827,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Exagger-eyes Volume Mascara 10ml",
-     "prijs": 34.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-volume-mascara",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/3J9BCViWBnbZLLxMfU7x09/58baec9e3b3d959d3dd2048cfe611541/043_240003_EXAGGEREYES_MASCARA_P_FULL_SIZE_OPEN_WITH_BRUSH_KK_2405.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Unreal Lips Healthy Glow Nectar Oil",
      "prijs": 28.0,
      "munt": "EUR",
@@ -1827,12 +1836,30 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Charlotte's Magic Cream 30 ml",
+     "prijs": 67.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/charlottes-magic-cream-30ml",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1HZf99QHJsP7duxB7JZgCy/0984aa020ba7a0900a452b4fa72fd3d7/MC-30ml.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Pillow Talk Lip Kit",
      "prijs": 59.85,
      "munt": "EUR",
      "was": 66.5,
      "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-lip-kit",
      "img": "https://images.ctfassets.net/wlke2cbybljx/5qNfvWt59qdvM1D2eNZjwp/81b539901268e11c9c50f4d90c20aa86/PILLOW_TALK_LIP_KIT-BUNDLE.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Airbrush Blur Complexion Perfecting Duo",
+     "prijs": 87.4,
+     "munt": "EUR",
+     "was": 92.0,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-blur-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/IFBfj3wrEx3PqfsLaUUAt/2847ee3d5bf7236e48c2854dea3af1bd/Conceal___Powder_Duo.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -1860,15 +1887,6 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/hollywood-complexion-contour-brush",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6wQ2Tcn9mS1UcmIuVWwO04/4fbfd9ff77418ebc051262ff93721dd3/Synthetic_Hollywood_Complexion_Brush_Packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Magic Cream 30 ml",
-     "prijs": 67.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/charlottes-magic-cream-30ml",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1HZf99QHJsP7duxB7JZgCy/0984aa020ba7a0900a452b4fa72fd3d7/MC-30ml.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -1917,15 +1935,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Foundation",
-     "prijs": 54.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-foundation-shade-5-neutral",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/5XjyYC3eHF5VjSz5jFWOo9/8b4006d6eb78976f3cd24a1d98b69349/AFF_FOUNDATION_OPEN_5N.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Beautiful Skin Island Glow Easy Tanning Drops",
      "prijs": 46.0,
      "munt": "EUR",
@@ -1944,39 +1953,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Glow Toner 150 ml",
-     "prijs": 50.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/glow-toner",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4Vw0t3g6QGQObfHjacOxlX/e0d31bd3a7a749ab3cd0f4d6f8ddeec6/GLOW_TONER_150ML.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Unisex Healthy Glow",
      "prijs": 45.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/unisex-healthy-glow-tinted-moisturiser",
      "img": "https://images.ctfassets.net/wlke2cbybljx/2NvdwzxTw2VzMOTwH42UCA/9b706ad29679121b5efde9dc46fc7dfd/Unisex-Healthy-Glow-packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Hollywood Flawless Complexion Duo",
-     "prijs": 97.2,
-     "munt": "EUR",
-     "was": 108.0,
-     "url": "https://www.charlottetilbury.com/nl/product/hollywood-flawless-complexion-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/WziXqPSJtYfm1xZWbSBvO/a9fc138971b45defa642212c0843c311/HOLLYWOOD_FLAWLESS_COMPLEXION_DUO-BUNDLE.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Unreal Skin & Blush Healthy Glow Duo",
-     "prijs": 81.0,
-     "munt": "EUR",
-     "was": 90.0,
-     "url": "https://www.charlottetilbury.com/nl/product/unreal-skin-foundation-blush-stick-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/14R4QEUy05FQBpdBCAWy4M/81be89e2cc813b117560699a7dfab360/Unreal_Blush_Foundation.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -1989,21 +1971,30 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Blur Concealer",
-     "prijs": 38.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blur-concealer-3-5-fair",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4mw3NKv3Ql7NmQMsBBveHd/ab3c524f1cbbe71c115c053a7b449567/AFF_Concealer-Shade3.5-Open.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Charlotte’s Magic Cream & Setting Spray Duo",
      "prijs": 115.6,
      "munt": "EUR",
      "was": 136.0,
      "url": "https://www.charlottetilbury.com/nl/product/charlottes-magic-cream-setting-spray-duo",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6976oorbJ2E2z8dWoQMKjd/e184e4ad58ffdb477037ada79c8f8b1a/B13_-_MAGIC_CREAM_SETTING_SPRAY_DUO.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Glow Toner 150 ml",
+     "prijs": 50.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/glow-toner",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4Vw0t3g6QGQObfHjacOxlX/e0d31bd3a7a749ab3cd0f4d6f8ddeec6/GLOW_TONER_150ML.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Hollywood Flawless Complexion Duo",
+     "prijs": 97.2,
+     "munt": "EUR",
+     "was": 108.0,
+     "url": "https://www.charlottetilbury.com/nl/product/hollywood-flawless-complexion-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/WziXqPSJtYfm1xZWbSBvO/a9fc138971b45defa642212c0843c311/HOLLYWOOD_FLAWLESS_COMPLEXION_DUO-BUNDLE.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2016,12 +2007,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Blur Complexion Perfecting Duo",
-     "prijs": 87.4,
+     "naam": "Charlotte Tilbury Airbrush Flawless Blur Concealer",
+     "prijs": 38.0,
      "munt": "EUR",
-     "was": 92.0,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-blur-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/IFBfj3wrEx3PqfsLaUUAt/2847ee3d5bf7236e48c2854dea3af1bd/Conceal___Powder_Duo.png?w=300&fm=jpg",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blur-concealer-3-5-fair",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4mw3NKv3Ql7NmQMsBBveHd/ab3c524f1cbbe71c115c053a7b449567/AFF_Concealer-Shade3.5-Open.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2196,15 +2187,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Matte Revolution Duo",
-     "prijs": 41.8,
-     "munt": "EUR",
-     "was": 76.0,
-     "url": "https://www.charlottetilbury.com/nl/product/matte-revolution-lipstick-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/28zy1CC1vhy7acLRaojCH6/83446ebb680073610e2983b15a9b7b2f/uk-blackfriday-pdp-bogo-mattrev-pt-ptmedium__1_.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Charlotte’s Iconic Beauty Wand Trio",
      "prijs": 75.6,
      "munt": "EUR",
@@ -2214,39 +2196,21 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Matte Revolution Duo",
+     "prijs": 41.8,
+     "munt": "EUR",
+     "was": 76.0,
+     "url": "https://www.charlottetilbury.com/nl/product/matte-revolution-lipstick-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/28zy1CC1vhy7acLRaojCH6/83446ebb680073610e2983b15a9b7b2f/uk-blackfriday-pdp-bogo-mattrev-pt-ptmedium__1_.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte’s Plump + Pout System",
      "prijs": 62.7,
      "munt": "EUR",
      "was": 104.5,
      "url": "https://www.charlottetilbury.com/nl/product/plump-pout-system-lip-kit",
      "img": "https://images.ctfassets.net/wlke2cbybljx/MjgDJvfMY5ysUZAQiRGLd/0d9a274510a02209984a7d3505d1e9b9/Bundle_7__NEW_-_LIP_TRIO_TO_BE_CREATED.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Joyphoria 50 ml",
-     "prijs": 49.5,
-     "munt": "EUR",
-     "was": 90.0,
-     "url": "https://www.charlottetilbury.com/nl/product/joyphoria-50ml",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/3SxzP3SGRBsRzmUOCevGrn/852c79b02b0394708f990bcba971d128/JOYPHORIA_50ML.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Airbrush Flawless Setting Spray Duo",
-     "prijs": 74.1,
-     "munt": "EUR",
-     "was": 78.0,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-setting-spray-set",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1O7rU8Du2eVB3d1RBbrMml/22ec57136a14a5203a55a1bd66e74669/MATTESS_ORGINAL-CLOSED-PDP.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Pillow Talk Blush Balm Lip Tint Duo",
-     "prijs": 62.7,
-     "munt": "EUR",
-     "was": 66.0,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-blush-balm-lip-tint-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/5Naz55nlIUhu4e8xRgNFkH/164d7a5810f08c8fd1fa2dbe3ff9b8a2/PT_Blush_Balm_-_PT_Blushed_Rose_-_duo_-_no_lid.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2268,12 +2232,30 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Bake + Blush Duo",
-     "prijs": 95.0,
+     "naam": "Charlotte Tilbury Joyphoria 50 ml",
+     "prijs": 49.5,
      "munt": "EUR",
-     "was": 100.0,
-     "url": "https://www.charlottetilbury.com/nl/product/flawless-brighten-blush-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/3LvMWpM4H6H5KMcnHUHAX/5dc3e34509555b1d286569ab66eca09a/Bundle_3__AIRBRUSH_FLAWLESS_BRIGHTEN___BLUSH_DUO.png?w=300&fm=jpg",
+     "was": 90.0,
+     "url": "https://www.charlottetilbury.com/nl/product/joyphoria-50ml",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/3SxzP3SGRBsRzmUOCevGrn/852c79b02b0394708f990bcba971d128/JOYPHORIA_50ML.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Pillow Talk Blush Balm Lip Tint Duo",
+     "prijs": 62.7,
+     "munt": "EUR",
+     "was": 66.0,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-blush-balm-lip-tint-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/5Naz55nlIUhu4e8xRgNFkH/164d7a5810f08c8fd1fa2dbe3ff9b8a2/PT_Blush_Balm_-_PT_Blushed_Rose_-_duo_-_no_lid.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Airbrush Flawless Setting Spray Duo",
+     "prijs": 74.1,
+     "munt": "EUR",
+     "was": 78.0,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-setting-spray-set",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1O7rU8Du2eVB3d1RBbrMml/22ec57136a14a5203a55a1bd66e74669/MATTESS_ORGINAL-CLOSED-PDP.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2286,21 +2268,39 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Airbrush Flawless Bake + Blush Duo",
+     "prijs": 95.0,
+     "munt": "EUR",
+     "was": 100.0,
+     "url": "https://www.charlottetilbury.com/nl/product/flawless-brighten-blush-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/3LvMWpM4H6H5KMcnHUHAX/5dc3e34509555b1d286569ab66eca09a/Bundle_3__AIRBRUSH_FLAWLESS_BRIGHTEN___BLUSH_DUO.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury The Airbrush Bronzing Kit",
+     "prijs": 86.28,
+     "munt": "EUR",
+     "was": 101.5,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-bronzer-brush-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/2dA78mnoMl4aJjZ3Vkm9bD/099dba8f164235e867853c6b20c19415/THE_AIRBRUSH_BRONZING_KIT_BRONZER___BRUSH_KIT-BUNDLE.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury New Mystery Beauty Icons L.o.v.e. Bag",
+     "prijs": 91.0,
+     "munt": "EUR",
+     "was": 182.0,
+     "url": "https://www.charlottetilbury.com/nl/product/mystery-box-black-friday",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6Idr9to22DehVE9REi59vQ/fe46274cab54ba45e7eab2917ea5f383/Uk-blackfriday-lovebag-pdp-silhouette.jpg.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Love Frequency 50 ml",
      "prijs": 49.5,
      "munt": "EUR",
      "was": 90.0,
      "url": "https://www.charlottetilbury.com/nl/product/love-frequency-50ml",
      "img": "https://images.ctfassets.net/wlke2cbybljx/2K5IiuaxqInKkvWoDRa230/6bd14f49cb42e8c3c2adf3a32985f06f/LOVE_FREQUENCY_50ML.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte’s Magic Serum Crystal Elixir Full-size + Travel-size Duo",
-     "prijs": 81.2,
-     "munt": "EUR",
-     "was": 116.0,
-     "url": "https://www.charlottetilbury.com/nl/product/magic-serum-full-size-travel-size-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/7c6M253sybAqbqWQ8yv0g9/b65c4508e407f9c828d81f275483206a/MS___Travel_size.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2313,12 +2313,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Charlotte's Magic Cream Full-size + Travel- Size Duo",
-     "prijs": 91.7,
+     "naam": "Charlotte Tilbury Charlotte’s Magic Serum Crystal Elixir Full-size + Travel-size Duo",
+     "prijs": 81.2,
      "munt": "EUR",
-     "was": 131.0,
-     "url": "https://www.charlottetilbury.com/nl/product/magic-cream-full-size-travel-size-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/55InSKEJzHi3mpWDayJcV3/f9f25dcb5a9e292ca919dd830167b09f/MC___Travel_size.png?w=300&fm=jpg",
+     "was": 116.0,
+     "url": "https://www.charlottetilbury.com/nl/product/magic-serum-full-size-travel-size-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/7c6M253sybAqbqWQ8yv0g9/b65c4508e407f9c828d81f275483206a/MS___Travel_size.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2331,21 +2331,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Charlotte’s Magic Crystal Glaze Skin Set",
-     "prijs": 126.65,
+     "naam": "Charlotte Tilbury Charlotte's Magic Cream Full-size + Travel- Size Duo",
+     "prijs": 91.7,
      "munt": "EUR",
-     "was": 149.0,
-     "url": "https://www.charlottetilbury.com/nl/product/magic-crystal-glaze-skin-set",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6lIeXerzdnnIm1N6Xyd3XC/5fe801a99c878b94311ada03ab0da31d/B12_-_MC_30ml___Magic_Serum_30ml__1_.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Airbrush Flawless Blush Blur Duo",
-     "prijs": 90.25,
-     "munt": "EUR",
-     "was": 95.0,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blush-brush-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/7k5Xi1561J6dfl4X8ZyzSJ/0834a9b532c189b4dc40395cf954bcb2/AIRBRUSH_FLAWLESS_BLUSH___BRUSH.png?w=300&fm=jpg",
+     "was": 131.0,
+     "url": "https://www.charlottetilbury.com/nl/product/magic-cream-full-size-travel-size-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/55InSKEJzHi3mpWDayJcV3/f9f25dcb5a9e292ca919dd830167b09f/MC___Travel_size.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2367,12 +2358,30 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury The Airbrush Bronzing Kit",
-     "prijs": 86.28,
+     "naam": "Charlotte Tilbury Charlotte's Magic Water Cream Full-size + Travel-size Duo",
+     "prijs": 91.7,
      "munt": "EUR",
-     "was": 101.5,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-bronzer-brush-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/2dA78mnoMl4aJjZ3Vkm9bD/099dba8f164235e867853c6b20c19415/THE_AIRBRUSH_BRONZING_KIT_BRONZER___BRUSH_KIT-BUNDLE.png?w=300&fm=jpg",
+     "was": 131.0,
+     "url": "https://www.charlottetilbury.com/nl/product/magic-water-cream-full-size-travel-size-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6RJXbYcTQZWTJXK3A4wrkf/0ef9080d5ac0b644b0bd710420579383/MWC___Travel_size.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Airbrush Flawless Blush Blur Duo",
+     "prijs": 90.25,
+     "munt": "EUR",
+     "was": 95.0,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blush-brush-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/7k5Xi1561J6dfl4X8ZyzSJ/0834a9b532c189b4dc40395cf954bcb2/AIRBRUSH_FLAWLESS_BLUSH___BRUSH.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte’s Magic Crystal Glaze Skin Set",
+     "prijs": 126.65,
+     "munt": "EUR",
+     "was": 149.0,
+     "url": "https://www.charlottetilbury.com/nl/product/magic-crystal-glaze-skin-set",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6lIeXerzdnnIm1N6Xyd3XC/5fe801a99c878b94311ada03ab0da31d/B12_-_MC_30ml___Magic_Serum_30ml__1_.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2394,21 +2403,21 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury The Burlesque Beauty Mystery Bag",
+     "prijs": 77.25,
+     "munt": "EUR",
+     "was": 154.5,
+     "url": "https://www.charlottetilbury.com/nl/product/mystery-box-burlesque-beauty",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6kZPwsmtvMNAvL1MXkrDTy/068065457db1a8ced57525720c8755b7/uk-blackfriday-minimysterybag-pdp-eedeluxe-reveal-packshot-burlesque__2_.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Airbrush Flawless Blur, Bronze + Blush Trio",
      "prijs": 140.85,
      "munt": "EUR",
      "was": 156.5,
      "url": "https://www.charlottetilbury.com/nl/product/flawless-blush-bronze-blur-trio",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6k4ofLbRMTlJFPIaTPp5DV/2a802467513ae1f2eaa5bfc7841a7748/AIRBRUSH_FLAWLESS_BLUSH_BRONZE___BLUR_TRIO__1_.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Mini Legendary Beauty Discovery Kit",
-     "prijs": 91.38,
-     "munt": "EUR",
-     "was": 107.5,
-     "url": "https://www.charlottetilbury.com/nl/product/charlottes-mini-legendary-beauty-icons",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1hCuRUlt8P7NYDamcCJ5mP/18fa54041b18c7592d5a15fd8871fcd4/CHARLOTTE-S_MINI_LEGENDARY_BEAUTY_DISCOVERY_KIT-BUNDLE.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2427,6 +2436,15 @@
      "was": 128.0,
      "url": "https://www.charlottetilbury.com/nl/product/hollywood-glam-on-the-go-set",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6dTUWJcblyDvyvfVkQ9SEP/0678324ee74ac55826403180a15b42f3/Bundle_2__NEW__ILIAP___BRUSH_SET.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte's Mini Legendary Beauty Discovery Kit",
+     "prijs": 91.38,
+     "munt": "EUR",
+     "was": 107.5,
+     "url": "https://www.charlottetilbury.com/nl/product/charlottes-mini-legendary-beauty-icons",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1hCuRUlt8P7NYDamcCJ5mP/18fa54041b18c7592d5a15fd8871fcd4/CHARLOTTE-S_MINI_LEGENDARY_BEAUTY_DISCOVERY_KIT-BUNDLE.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2454,15 +2472,6 @@
      "was": 150.0,
      "url": "https://www.charlottetilbury.com/nl/product/magic-energy-100ml",
      "img": "https://images.ctfassets.net/wlke2cbybljx/1ldlMCmButzrZxqsRJPfnf/b078dc1c174fb8b4be2776e3de94c0ec/MAGIC-ENERGY-100ML-CLOSED-PACKSHOT.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Magic Water Cream Full-size + Travel-size Duo",
-     "prijs": 91.7,
-     "munt": "EUR",
-     "was": 131.0,
-     "url": "https://www.charlottetilbury.com/nl/product/magic-water-cream-full-size-travel-size-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6RJXbYcTQZWTJXK3A4wrkf/0ef9080d5ac0b644b0bd710420579383/MWC___Travel_size.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2502,15 +2511,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury New Mystery Beauty Icons L.o.v.e. Bag",
-     "prijs": 91.0,
-     "munt": "EUR",
-     "was": 182.0,
-     "url": "https://www.charlottetilbury.com/nl/product/mystery-box-black-friday",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6Idr9to22DehVE9REi59vQ/fe46274cab54ba45e7eab2917ea5f383/Uk-blackfriday-lovebag-pdp-silhouette.jpg.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury The Screen Siren Mystery Bag",
      "prijs": 82.25,
      "munt": "EUR",
@@ -2526,15 +2526,6 @@
      "was": 175.0,
      "url": "https://www.charlottetilbury.com/nl/product/mystery-box-hollywood-icon",
      "img": "https://images.ctfassets.net/wlke2cbybljx/2LHIoKikrmRkRVWSqWmuaP/f64c42c9018f1b21b27e39aa75348d1b/uk-blackfriday-minimysterybag-pdp-eedeluxe-reveal-packshot-hollywood.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury The Burlesque Beauty Mystery Bag",
-     "prijs": 77.25,
-     "munt": "EUR",
-     "was": 154.5,
-     "url": "https://www.charlottetilbury.com/nl/product/mystery-box-burlesque-beauty",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6kZPwsmtvMNAvL1MXkrDTy/068065457db1a8ced57525720c8755b7/uk-blackfriday-minimysterybag-pdp-eedeluxe-reveal-packshot-burlesque__2_.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2628,15 +2619,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Blur Concealer",
-     "prijs": 38.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blur-concealer-4-fair-medium",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6F7xim6AB9eQy5Tmr0F006/b5868f5aec8231c3d8acfeb2ce812cde/AFF_Concealer-Shade4-Open.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Unreal Blush + Glow Mini Trio",
      "prijs": 42.0,
      "munt": "EUR",
@@ -2652,6 +2634,15 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-foundation-shade-4-neutral",
      "img": "https://images.ctfassets.net/wlke2cbybljx/DwdNddjGangqUdBmMeHG6/5f7ed402ad4a4575efef404285f9b643/AFF_FOUNDATION_OPEN_4N_SHADOW.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Airbrush Flawless Blur Concealer",
+     "prijs": 38.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blur-concealer-4-fair-medium",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6F7xim6AB9eQy5Tmr0F006/b5868f5aec8231c3d8acfeb2ce812cde/AFF_Concealer-Shade4-Open.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2673,15 +2664,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Unreal Highlighter",
-     "prijs": 42.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/unreal-highlighter-stick-glazed-goddess",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4wF9bhYfu70SJReYBYgKZt/82c00e52efce10efec8949f2a6d4148c/unreal-highlighter-packshot-open-shadow__2_.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Mini Unreal Blush Healthy Glow Stick",
      "prijs": 21.0,
      "munt": "EUR",
@@ -2691,21 +2673,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Pillow Talk Beauty Soulmates Palette",
-     "prijs": 53.0,
+     "naam": "Charlotte Tilbury Big Lip Plumpgasm Mini Trio",
+     "prijs": 40.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-beauty-soulmates-face-palette-pink",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/2B4u1odG3Z3FUyGyuYMgP6/4a88aa594de439f4d712a182410bd132/BeautySoulmate-FlawlessPink-Open.png?w=300&fm=jpg",
+     "url": "https://www.charlottetilbury.com/nl/product/mini-plumpgasm-lip-gloss-trio",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1wNGIzBee5NOQ4MyErPYkz/5d8ad7fc8ec3f6e6c6be7f459003f151/Packshot_with_Products__UNREAL_LIPS_JUICYLICIOUS_MINI_TRIO_-_XMAS_28.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Blush Blur",
-     "prijs": 46.0,
+     "naam": "Charlotte Tilbury Beautiful Skin Radiant Concealer",
+     "prijs": 38.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blush-blur-blushgasm",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/wLUFnXrP32j38Bp1kA7g1/88d22e801938e55b614583af70b21955/BLUSHGASM.png?w=300&fm=jpg",
+     "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-radiant-concealer-2-fair",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1Kt2ei2nWJE7spplONAHJK/50445c29579b28e6c21101d1f1711f43/BSC-Packshot-2-Open.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2718,21 +2700,57 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Airbrush Flawless Blush Blur",
+     "prijs": 46.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-blush-blur-blushgasm",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/wLUFnXrP32j38Bp1kA7g1/88d22e801938e55b614583af70b21955/BLUSHGASM.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Unreal Highlighter",
+     "prijs": 42.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/unreal-highlighter-stick-glazed-goddess",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4wF9bhYfu70SJReYBYgKZt/82c00e52efce10efec8949f2a6d4148c/unreal-highlighter-packshot-open-shadow__2_.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Pillow Talk Beauty Soulmates Palette",
+     "prijs": 53.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-beauty-soulmates-face-palette-pink",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/2B4u1odG3Z3FUyGyuYMgP6/4a88aa594de439f4d712a182410bd132/BeautySoulmate-FlawlessPink-Open.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Juicy, Plumper-looking Lips Kit",
+     "prijs": 54.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/juicy-plumper-lip-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1Fg7sDh30VpzrbzJwqfapJ/809477c68fa621b565d192ee453054c2/Jucy-Plumper-Looking-Lip-Kit-Product.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Unreal Summer Glow Trio",
+     "prijs": 118.8,
+     "munt": "EUR",
+     "was": 132.0,
+     "url": "https://www.charlottetilbury.com/nl/product/unreal-foundation-highlighter-blush-stick-trio",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/Cb12ONbAbtQMo4HUUYBEV/f0cb2861dc0437d2e83b03d91cc0b827/unreal-highlighter-bundle-3-shadow.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Rock 'n' Kohl",
      "prijs": 32.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/rock-n-kohl-bedroom-black",
      "img": "https://images.ctfassets.net/wlke2cbybljx/1lvzCIXl3InaNVjLJFdHvX/53947cb875b453b3ab89806cecea4aa8/eyecampaign25_p_LH_0225_RNK_BEDROOM_BLACK-OPEN____.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Big Lip Plumpgasm Mini Trio",
-     "prijs": 40.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/mini-plumpgasm-lip-gloss-trio",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1wNGIzBee5NOQ4MyErPYkz/5d8ad7fc8ec3f6e6c6be7f459003f151/Packshot_with_Products__UNREAL_LIPS_JUICYLICIOUS_MINI_TRIO_-_XMAS_28.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2754,15 +2772,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beautiful Skin Radiant Concealer",
-     "prijs": 38.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-radiant-concealer-2-fair",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1Kt2ei2nWJE7spplONAHJK/50445c29579b28e6c21101d1f1711f43/BSC-Packshot-2-Open.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Airbrush Flawless Blur Loose Powder",
      "prijs": 54.0,
      "munt": "EUR",
@@ -2781,30 +2790,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Lip Cheat Contour Duo",
-     "prijs": 28.5,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/lip-cheat-contour-duo-medium",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/5wLZvK8DhOtZwYfhGUefAz/05d71b18ddc9f9e31b45908116e85e33/LIPCONTOURDUO-MEDIUM-OPEN.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Unreal Summer Glow Trio",
-     "prijs": 118.8,
-     "munt": "EUR",
-     "was": 132.0,
-     "url": "https://www.charlottetilbury.com/nl/product/unreal-foundation-highlighter-blush-stick-trio",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/Cb12ONbAbtQMo4HUUYBEV/f0cb2861dc0437d2e83b03d91cc0b827/unreal-highlighter-bundle-3-shadow.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Pillow Talk Blush Balm Lip Tint",
      "prijs": 34.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-blush-balm-lip-tint-pillow-talk-medium",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6F2Cq5XYOBeWE0CT3KJKfC/40cabfab3b0a2457950e60a7bee69e19/PT_Blush_Balm_-_PT_Medium_-_Open.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Lip Cheat Contour Duo",
+     "prijs": 28.5,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/lip-cheat-contour-duo-medium",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/5wLZvK8DhOtZwYfhGUefAz/05d71b18ddc9f9e31b45908116e85e33/LIPCONTOURDUO-MEDIUM-OPEN.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2835,15 +2835,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Exagger-eyes Easy Eyeshadow Stick",
-     "prijs": 35.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-eyeshadow-stick-nude-sculpt",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/7AVBtq2WFQLNtVe979JkGr/16468d67e7ffa611f843a1258eee5e4f/Nude_Sculpt_-_open.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Pillow Talk Beauty Soulmates Palette",
      "prijs": 53.0,
      "munt": "EUR",
@@ -2862,15 +2853,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury K.i.s.s.i.n.g",
-     "prijs": 38.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/hollywood-beauty-icons-icon-baby",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/5WgBucW5A9uNhtyL3vXPzw/307135678740b2886ec98006e0ee455f/ICON-BABY-PACKSHOT.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Matte Beauty Blush Wand",
      "prijs": 42.0,
      "munt": "EUR",
@@ -2880,30 +2862,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Hollywood Flawless Light Tricks Eye Palette",
-     "prijs": 68.0,
+     "naam": "Charlotte Tilbury Exagger-eyes Easy Eyeshadow Stick",
+     "prijs": 35.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/hollywood-flawless-light-tricks-eyeshadow-palette",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/64bS8LpD8jhHvFj6ItZAsQ/8f121a5aaaccd7cd0d9b406aef916b91/Open_Packshot_of__EWLPX12X1RGL_HOLLYWOOD_FLAWLESS_LIGHT_TRICKS_EYE_PALETTE.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Pillow Talk Eyeliner",
-     "prijs": 28.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-eyeliner",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/3x1xSOUCRFkumjdoulSVyZ/287b720c052884d60ca56dda7437bc78/Eyeliner-Pillowtalk-Open-Packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Life Changing Lip Mask",
-     "prijs": 32.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/life-changing-lip-mask-pillow-talk",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/18Ofh2qWEhjH7GmnGDwoxk/e8419d295fd7b40dfc918e7ca0ed2b65/LipMask_SHADOWPT_OPEN.png?w=300&fm=jpg",
+     "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-eyeshadow-stick-nude-sculpt",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/7AVBtq2WFQLNtVe979JkGr/16468d67e7ffa611f843a1258eee5e4f/Nude_Sculpt_-_open.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2916,12 +2880,30 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Juicy, Plumper-looking Lips Kit",
-     "prijs": 54.0,
+     "naam": "Charlotte Tilbury K.i.s.s.i.n.g",
+     "prijs": 38.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/juicy-plumper-lip-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1Fg7sDh30VpzrbzJwqfapJ/809477c68fa621b565d192ee453054c2/Jucy-Plumper-Looking-Lip-Kit-Product.png?w=300&fm=jpg",
+     "url": "https://www.charlottetilbury.com/nl/product/hollywood-beauty-icons-icon-baby",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/5WgBucW5A9uNhtyL3vXPzw/307135678740b2886ec98006e0ee455f/ICON-BABY-PACKSHOT.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Pillow Talk Eyeliner",
+     "prijs": 28.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-eyeliner",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/3x1xSOUCRFkumjdoulSVyZ/287b720c052884d60ca56dda7437bc78/Eyeliner-Pillowtalk-Open-Packshot.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Hollywood Flawless Light Tricks Eye Palette",
+     "prijs": 68.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/hollywood-flawless-light-tricks-eyeshadow-palette",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/64bS8LpD8jhHvFj6ItZAsQ/8f121a5aaaccd7cd0d9b406aef916b91/Open_Packshot_of__EWLPX12X1RGL_HOLLYWOOD_FLAWLESS_LIGHT_TRICKS_EYE_PALETTE.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2931,6 +2913,24 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/mini-airbrush-flawless-finish-4-deep",
      "img": "https://images.ctfassets.net/wlke2cbybljx/4ipR23JxXrO4QgnBt6GKxz/e47b30803d4598031b6177a7beca0c18/AFFMINI-DEEP-LEGENDARY-PDP-BESTSELLER.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Life Changing Lip Mask",
+     "prijs": 32.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/life-changing-lip-mask-pillow-talk",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/18Ofh2qWEhjH7GmnGDwoxk/e8419d295fd7b40dfc918e7ca0ed2b65/LipMask_SHADOWPT_OPEN.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Eyes To Mesmerise",
+     "prijs": 36.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/eyes-to-mesmerise-champagne",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1juPxD7wzecknVzBSc3LRb/be0889342519388e2a0978dae24e5cfa/Champagne-Lid-Off-Packshot.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2961,12 +2961,30 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Beautiful Skin Foundation",
+     "prijs": 54.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-foundation-6-neutral",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/5276nS5NdTbq4kjvf3HwRC/2f3f82e8f94ae1fc369134388ff90d5d/BEAUTIFUL_SKIN_FOUNDATION_SHADE_6_NEUTRAL_LID_SIDE.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Hyaluronic Happikiss",
      "prijs": 38.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/hyaluronic-happikiss-lipstick-crystal",
      "img": "https://images.ctfassets.net/wlke2cbybljx/30BMwlS0YAwwnpEv4pRbTy/57600894559ad63b27b41014c63ec33f/Crystal-Open-Happikiss-Packshot.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Super Nudes Duo Liner",
+     "prijs": 31.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/super-nudes-eye-liner-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/3gjCy7xE7VsXPuuZV7UAJq/c81ce4e49a051cfca5a0485b70613cb8/Supernudes-Eyeliner-Open-Packshot.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -2988,48 +3006,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Hollywood Instant Look In A Palette",
-     "prijs": 69.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/instant-look-in-a-palette-dreamy-bronzed-beauty",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6qoQ5qhjx2i2yNqrecIItu/c1309409168285ac23f1db03e2e04585/LOOK_IN_A_PALETTE_-_DREAMY__BRONZED_BEAUTY_-_HOLLYWOOD_REDS-OPEN.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Eyes To Mesmerise",
-     "prijs": 36.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/eyes-to-mesmerise-champagne",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1juPxD7wzecknVzBSc3LRb/be0889342519388e2a0978dae24e5cfa/Champagne-Lid-Off-Packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Beautiful Skin Foundation",
-     "prijs": 54.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-foundation-6-neutral",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/5276nS5NdTbq4kjvf3HwRC/2f3f82e8f94ae1fc369134388ff90d5d/BEAUTIFUL_SKIN_FOUNDATION_SHADE_6_NEUTRAL_LID_SIDE.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Super Nudes Duo Liner",
-     "prijs": 31.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/super-nudes-eye-liner-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/3gjCy7xE7VsXPuuZV7UAJq/c81ce4e49a051cfca5a0485b70613cb8/Supernudes-Eyeliner-Open-Packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Exagger-eyes Easy Eyeshadow Stick",
      "prijs": 35.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-eyeshadow-stick-satin-diamonds",
      "img": "https://images.ctfassets.net/wlke2cbybljx/4JcfLerfsUVBMgTc8YNAQe/a2cbb235edf7bd2b40c9992be8529d23/Satin_Diamonds_-_open.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Hollywood Instant Look In A Palette",
+     "prijs": 69.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/instant-look-in-a-palette-dreamy-bronzed-beauty",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6qoQ5qhjx2i2yNqrecIItu/c1309409168285ac23f1db03e2e04585/LOOK_IN_A_PALETTE_-_DREAMY__BRONZED_BEAUTY_-_HOLLYWOOD_REDS-OPEN.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -3075,15 +3066,6 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/airbrush-matte-bronzer-fair",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6qTkLle1oXyHDA1AnFQU9j/6d62dc517f4403646c8be9064e347ac7/AFF_Bronzer_Fair_Packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Unreal Summer Blush + Glow Duo",
-     "prijs": 79.8,
-     "munt": "EUR",
-     "was": 84.0,
-     "url": "https://www.charlottetilbury.com/nl/product/unreal-highlighter-blush-stick-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/pIQch9taETM6aGWMvVRc3/e3b5f02b707d618bc42209b7d404c0bc/unreal-highlighter-bundle-2-shadow.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -3237,6 +3219,15 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-eyeshadow-stick-desert-sculpt",
      "img": "https://images.ctfassets.net/wlke2cbybljx/12OA02DS1nQtxYQnNXVE53/ab1b2d6540873cebc1f3a52aea295327/Desert_Sculpt_-_open.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Unreal Summer Blush + Glow Duo",
+     "prijs": 79.8,
+     "munt": "EUR",
+     "was": 84.0,
+     "url": "https://www.charlottetilbury.com/nl/product/unreal-highlighter-blush-stick-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/pIQch9taETM6aGWMvVRc3/e3b5f02b707d618bc42209b7d404c0bc/unreal-highlighter-bundle-2-shadow.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -3447,21 +3438,21 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Charlotte's Magic Water Cream 30 ml",
+     "prijs": 67.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/charlottes-magic-water-cream-30ml",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6LVPARDWeqh5uwVWnjlCp/f60b0c93e011be7c71dc600616ba9813/MWC-50ML-PACKSHOTS-AW.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Magic Skin Spa In A Box",
      "prijs": 150.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/magic-skin-spa-box",
      "img": "https://images.ctfassets.net/wlke2cbybljx/4C73mprAStGWHURCVAAIv7/c69018f632efa2ef11d13ce7fd9e4dc5/ddd5e599-edf1-469e-9917-0c1964168444.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Cryo-recovery Eye Serum 15 ml",
-     "prijs": 59.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/cryo-recovery-eye-serum",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4UtS77FLaxsPfSGjfC3Pdp/bb161f45de56eaeb35ce587444500125/cryo-Eye-Serum-Closed-Packshot.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -3474,6 +3465,15 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Cryo-recovery Eye Serum 15 ml",
+     "prijs": 59.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/cryo-recovery-eye-serum",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4UtS77FLaxsPfSGjfC3Pdp/bb161f45de56eaeb35ce587444500125/cryo-Eye-Serum-Closed-Packshot.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Magic Hydration Revival Routine",
      "prijs": 69.0,
      "munt": "EUR",
@@ -3483,21 +3483,21 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Life Changing Lip Mask",
-     "prijs": 32.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/life-changing-lip-mask-magic-glow",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/1AC4U63YSmJQxkd1iB18JA/3f319848a3caafdc8bb76a39155cf18e/LipMask_SHADOWMagicLip_OPEN.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Multi-miracle Glow 15 ml",
      "prijs": 15.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/travel-sized-multi-miracle-glow-cleanser",
      "img": "https://images.ctfassets.net/wlke2cbybljx/Cy9U4SZTUX4fvPVftHNx2/d72b68e8d11b6017db0a95ccf4f56695/Multi-Miracle-Glow-travelsize.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Life Changing Lip Mask",
+     "prijs": 32.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/life-changing-lip-mask-magic-glow",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/1AC4U63YSmJQxkd1iB18JA/3f319848a3caafdc8bb76a39155cf18e/LipMask_SHADOWMagicLip_OPEN.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -3525,15 +3525,6 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/charlottes-magic-hydration-revival-cleanser",
      "img": "https://images.ctfassets.net/wlke2cbybljx/12r4SV4Gupe2vUwkJcKaGe/7cbfe5f7f5785ff0764d164a4d57ad3b/120ML_MAGIC_CLEANSER.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Magic Water Cream 30 ml",
-     "prijs": 67.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/charlottes-magic-water-cream-30ml",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6LVPARDWeqh5uwVWnjlCp/f60b0c93e011be7c71dc600616ba9813/MWC-50ML-PACKSHOTS-AW.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -3690,15 +3681,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Beautiful Skin Island Glow Easy Tanning Drops",
-     "prijs": 46.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-tanning-drops-tan-deep",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/2adnkbQzDauP8p8bn08ngD/9014d8cf023ebe26178a4bdde73cb24d/Open-Packshot.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Magic Night Cream 50 ml (navulling)",
      "prijs": 110.0,
      "munt": "EUR",
@@ -3786,6 +3768,15 @@
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/multi-miracle-glow",
      "img": "https://images.ctfassets.net/wlke2cbybljx/707wZ6QS4TwN6hP049gaSK/adfc0900b2608645e3b8ae957414ff36/Multi_Miracle_Glow.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Beautiful Skin Island Glow Easy Tanning Drops",
+     "prijs": 46.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/beautiful-skin-tanning-drops-tan-deep",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/2adnkbQzDauP8p8bn08ngD/9014d8cf023ebe26178a4bdde73cb24d/Open-Packshot.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -4284,6 +4275,15 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Pillow Talk Icons On The Go",
+     "prijs": 49.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-on-the-go",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4Y7FaBwDkr3pY1oRnjzlop/e06151b1c99d914606e46eb3852eb6f2/Packshot_with_Products__PILLOW_TALK_ICONS_ON_THE_GO.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Hollywood Mini Brush Set",
      "prijs": 59.0,
      "munt": "EUR",
@@ -4302,24 +4302,6 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Pillow Talk Icons On The Go",
-     "prijs": 49.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-on-the-go",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4Y7FaBwDkr3pY1oRnjzlop/e06151b1c99d914606e46eb3852eb6f2/Packshot_with_Products__PILLOW_TALK_ICONS_ON_THE_GO.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Mini Pillow Talk Lip Kit",
-     "prijs": 28.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/mini-pillow-talk-lip-kit-fair",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/tF8BSMFhPLLESnHxOpQMB/34b296b66436585c1d7472e93e936034/MINI_PILLOW_TALK_LIP_KIT.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
      "naam": "Charlotte Tilbury Pillow Talk Makeup Bag",
      "prijs": 41.0,
      "munt": "EUR",
@@ -4329,12 +4311,12 @@
      "voorraad": true
     },
     {
-     "naam": "Charlotte Tilbury Airbrush Flawless Blur Puff Duo",
-     "prijs": 21.0,
+     "naam": "Charlotte Tilbury Mini Pillow Talk Lip Kit",
+     "prijs": 28.0,
      "munt": "EUR",
      "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-powder-puff-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/68UnsfZT7Zqzz2kOhxSDAa/aef118bcc57d96dc948fa0978d81f602/Packshot_of__AIRBRUSH_FLAWLESS_EASY_SOFT_BLUR_BRONZER___BLUSHER_BRUSH.png?w=300&fm=jpg",
+     "url": "https://www.charlottetilbury.com/nl/product/mini-pillow-talk-lip-kit-fair",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/tF8BSMFhPLLESnHxOpQMB/34b296b66436585c1d7472e93e936034/MINI_PILLOW_TALK_LIP_KIT.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -4365,84 +4347,21 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Airbrush Flawless Blur Puff Duo",
+     "prijs": 21.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/airbrush-flawless-powder-puff-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/68UnsfZT7Zqzz2kOhxSDAa/aef118bcc57d96dc948fa0978d81f602/Packshot_of__AIRBRUSH_FLAWLESS_EASY_SOFT_BLUR_BRONZER___BLUSHER_BRUSH.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Charlotte's Palette Of Beautifying Eye Trends",
      "prijs": 60.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/beautifying-eye-trends-palette-digital-lilac",
      "img": "https://images.ctfassets.net/wlke2cbybljx/DhXReR8dIsvHObVL38l3r/849cbff95a168ee4b51cec2cd34863f9/1000x1000_Digital-Lilac_closed.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Pillow Talk Love Frequency Kit",
-     "prijs": 48.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-love-frequency-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4mVZoP1cwuAVafWJ8586fQ/522b6627ec2df79d97515a1d59b720a3/PILLOW_TALK_LOVE_FREQUENCY_KIT-BUNDLE.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Pillow Talk Blush Balm Lip Kit",
-     "prijs": 58.43,
-     "munt": "EUR",
-     "was": 61.5,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-blush-balm-lip-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/70lW64bmLCt06huj3wAysW/56200f4d2ef6386e30078b77656300d6/Lip_Kit_-_Bundle.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury The Gift Of Love",
-     "prijs": 160.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/gift-of-love-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/6ZD34VVbcbSR3szGQGjtO4/e91a684502efb2539d6af887bb2c5776/THE-GIFT-OF-LOVE-BOX.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Pillow Talk Lip Kit & Makeup Bag",
-     "prijs": 96.75,
-     "munt": "EUR",
-     "was": 107.5,
-     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-lip-kit-makeup-bag",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/63sImPBf1NRubirQscx0R9/e3477baab480602b99866ab9c6706e76/PT-Bundle-PDP.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Charlotte's Fragrance Collection Of Emotions",
-     "prijs": 52.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/mini-perfume-gift-set",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/7fbzjkCuvzY2Rud1vQS243/8fb9c92d09f9b03fc2e022f2b85acaaf/Packshot_with_Products__CHARLOTTE-S_FRAGRANCE_COLLECTION_OF_EMOTIONS.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury More Sex Exagger-eyes Kit",
-     "prijs": 43.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/more-sex-exagger-eyes-kit",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/4hDuhqRvOac79oMxGXoX6V/3210b6b497f411e94b5f7dda46ad8bee/MORE_SEX_EXAGGER-EYES_KIT-BUNDLE.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury Exagger-eyes Easy Eyeshadow & Mascara Duo",
-     "prijs": 65.55,
-     "munt": "EUR",
-     "was": 69.0,
-     "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-eyeshadow-mascara-duo",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/5cn2NZ3DRJcIb6wsoilir3/1e246f651b2ce826c9492741670691d9/B2_-_EXAGGER-EYES_EASY_EYESHADOW___MASCARA_DUO.png?w=300&fm=jpg",
-     "voorraad": true
-    },
-    {
-     "naam": "Charlotte Tilbury New! Charlotte’s Gifting Experts",
-     "prijs": 0.0,
-     "munt": "EUR",
-     "was": null,
-     "url": "https://www.charlottetilbury.com/nl/product/charlottes-gifting-experts",
-     "img": "https://images.ctfassets.net/wlke2cbybljx/25jZDUwXQvFMaZpgYrU5ax/e5d018e35b4ddb40a81538b4f7929af7/2105078_BEAUTY_LIGHT_WAND_CONTOUR_WAND_EM_BLW_PINKGASM_SUNSET_TAN_MODEL_SO_2405.jpg?w=300&fm=jpg",
      "voorraad": true
     },
     {
@@ -4455,12 +4374,84 @@
      "voorraad": true
     },
     {
+     "naam": "Charlotte Tilbury Pillow Talk Love Frequency Kit",
+     "prijs": 48.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-love-frequency-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4mVZoP1cwuAVafWJ8586fQ/522b6627ec2df79d97515a1d59b720a3/PILLOW_TALK_LOVE_FREQUENCY_KIT-BUNDLE.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury The Gift Of Love",
+     "prijs": 160.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/gift-of-love-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/6ZD34VVbcbSR3szGQGjtO4/e91a684502efb2539d6af887bb2c5776/THE-GIFT-OF-LOVE-BOX.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Pillow Talk Blush Balm Lip Kit",
+     "prijs": 58.43,
+     "munt": "EUR",
+     "was": 61.5,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-blush-balm-lip-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/70lW64bmLCt06huj3wAysW/56200f4d2ef6386e30078b77656300d6/Lip_Kit_-_Bundle.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Charlotte's Fragrance Collection Of Emotions",
+     "prijs": 52.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/mini-perfume-gift-set",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/7fbzjkCuvzY2Rud1vQS243/8fb9c92d09f9b03fc2e022f2b85acaaf/Packshot_with_Products__CHARLOTTE-S_FRAGRANCE_COLLECTION_OF_EMOTIONS.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury New! Charlotte’s Gifting Experts",
+     "prijs": 0.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/charlottes-gifting-experts",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/25jZDUwXQvFMaZpgYrU5ax/e5d018e35b4ddb40a81538b4f7929af7/2105078_BEAUTY_LIGHT_WAND_CONTOUR_WAND_EM_BLW_PINKGASM_SUNSET_TAN_MODEL_SO_2405.jpg?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Pillow Talk Lip Kit & Makeup Bag",
+     "prijs": 96.75,
+     "munt": "EUR",
+     "was": 107.5,
+     "url": "https://www.charlottetilbury.com/nl/product/pillow-talk-lip-kit-makeup-bag",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/63sImPBf1NRubirQscx0R9/e3477baab480602b99866ab9c6706e76/PT-Bundle-PDP.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury More Sex Exagger-eyes Kit",
+     "prijs": 43.0,
+     "munt": "EUR",
+     "was": null,
+     "url": "https://www.charlottetilbury.com/nl/product/more-sex-exagger-eyes-kit",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/4hDuhqRvOac79oMxGXoX6V/3210b6b497f411e94b5f7dda46ad8bee/MORE_SEX_EXAGGER-EYES_KIT-BUNDLE.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
      "naam": "Charlotte Tilbury Joyphoria 10 ml",
      "prijs": 23.0,
      "munt": "EUR",
      "was": null,
      "url": "https://www.charlottetilbury.com/nl/product/joyphoria-10ml",
      "img": "https://images.ctfassets.net/wlke2cbybljx/6qB7ESHnBCsLaFStSKyQZa/00505540a5030f32d32dd15be164d82c/JOYPHORIA-10ML.png?w=300&fm=jpg",
+     "voorraad": true
+    },
+    {
+     "naam": "Charlotte Tilbury Exagger-eyes Easy Eyeshadow & Mascara Duo",
+     "prijs": 65.55,
+     "munt": "EUR",
+     "was": 69.0,
+     "url": "https://www.charlottetilbury.com/nl/product/exagger-eyes-eyeshadow-mascara-duo",
+     "img": "https://images.ctfassets.net/wlke2cbybljx/5cn2NZ3DRJcIb6wsoilir3/1e246f651b2ce826c9492741670691d9/B2_-_EXAGGER-EYES_EASY_EYESHADOW___MASCARA_DUO.png?w=300&fm=jpg",
      "voorraad": true
     },
     {
